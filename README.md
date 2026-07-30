@@ -1,1 +1,0 @@
-# projet-quiz-Licence
